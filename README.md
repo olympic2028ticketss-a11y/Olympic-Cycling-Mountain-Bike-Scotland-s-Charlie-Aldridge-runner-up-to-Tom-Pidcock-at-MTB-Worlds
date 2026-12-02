@@ -1,0 +1,1 @@
+# Olympic-Cycling-Mountain-Bike-Scotland-s-Charlie-Aldridge-runner-up-to-Tom-Pidcock-at-MTB-Worlds
